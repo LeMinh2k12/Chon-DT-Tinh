@@ -1,0 +1,1 @@
+Kiểu bài dp grid nhưng có thể skip 1 ô
